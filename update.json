@@ -1,0 +1,7 @@
+{
+  "versionCode": 110,
+  "versionName": "0.2.110",
+  "apk": "https://raw.githubusercontent.com/eds-prog/litetv-releases/main/litetv-110.apk",
+  "sha256": "80a9f5d4f8eaf67fa85fe8c22fbeea6aca2c0167a6453c9aa3602704223cbccb",
+  "notes": "Self-update: don't crash if the TV can't show the install confirmation; explain the permission"
+}
