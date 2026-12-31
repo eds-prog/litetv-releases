@@ -1,0 +1,7 @@
+{
+  "versionCode": 133,
+  "versionName": "0.2.133",
+  "apk": "https://raw.githubusercontent.com/eds-prog/litetv-releases/main/litetv-133.apk",
+  "sha256": "bd804135707917fdb8f3b1787d5baddf234491a76f4f62792bc15e4d186366b8",
+  "notes": "YouTube fixes: NewPipeExtractor v0.27.2 -> v0.27.3"
+}
